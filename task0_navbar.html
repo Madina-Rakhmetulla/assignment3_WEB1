@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Task0 — Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .hero{background:linear-gradient(135deg,#2563eb,#1e3a8a);color:white;padding:60px 20px;text-align:center;border-radius:12px;margin-top:20px;}
+    .hero h1{font-size:42px;margin-bottom:12px;}
+    .hero p{font-size:18px;margin-bottom:20px;color:#e0e7ff;}
+    .hero .btn{font-size:16px;padding:12px 20px;}
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin:40px 0;}
+    .feature{background:white;padding:20px;border-radius:10px;box-shadow:0 6px 18px rgba(2,6,23,0.06);text-align:center;}
+    .feature h3{margin:12px 0 8px;}
+    .mini-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:20px 0;}
+    .mini-gallery img{width:100%;height:200px;object-fit:cover;border-radius:8px;box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+    .footer{margin-top:40px;padding:20px;text-align:center;color:#6b7280;}
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">MyLibrary</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="task0_navbar.html">Home</a></li>
+        <li><a href="task1_cards.html">Cards</a></li>
+        <li><a href="task2_grid_layout.html">Layout</a></li>
+        <li><a href="task3_gallery.html">Gallery</a></li>
+        <li><a href="task4_portfolio.html">Portfolio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="hero">
+      <h1>Welcome to MyLibrary</h1>
+      <p>Discover books, authors, and create your own reading lists</p>
+      <a href="task1_cards.html" class="btn">Explore Library</a>
+    </div>
+
+    
+    <h2 class="section-title">Features</h2>
+    <div class="features">
+      <div class="feature"><h3>📚 Huge Collection</h3><p>Browse thousands of books across genres.</p></div>
+      <div class="feature"><h3>👤 Author Profiles</h3><p>Learn about famous authors and their works.</p></div>
+      <div class="feature"><h3>📝 Reading Lists</h3><p>Create and manage your personal lists.</p></div>
+      <div class="feature"><h3>🔎 Smart Search</h3><p>Quickly find the book you need.</p></div>
+    </div>
+
+    
+    <h2 class="section-title">Preview Gallery</h2>
+    <div class="mini-gallery">
+      <img src="images/gallery1.jpg" alt="Book One">
+      <img src="images/gallery2.jpg" alt="Book Two">
+      <img src="images/gallery3.jpg" alt="Book Three">
+      <img src="images/gallery4.jpg" alt="Book Four">
+    </div>
+    <p style="text-align:right;"><a href="task3_gallery.html" class="btn">View More →</a></p>
+  </div>
+
+  <div class="footer">© 2025 — Madina Rakhmetulla | MyLibrary Project</div>
+</body>
+</html>
